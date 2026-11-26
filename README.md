@@ -8,7 +8,7 @@ Aspiring Bioinformatician from Zimbabwe | Biology + Code + Data
 - 💻 Learning Python, R, Git, and Linux (WSL / Ubuntu)
 - 🛑 Based in Harare, Zimbabwe
 
-- ## What I'm working on
+ ## What I'm working on
 - 🧪 Rosalind problems - learning bioinformatics with Python
 - 📊 Data Analysis projects with Python and R
 - 🌱 Growing from beginner to job-ready bioinformatician
