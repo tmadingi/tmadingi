@@ -3,7 +3,7 @@
 Aspiring Bioinformatician from Zimbabwe | Biology + Code + Data 
 
 ## About me
-- 🎓 Building my skills in Bioinformatics my skills in Bioinformatics over the next 12 months
+- 🎓 Building my skills in Bioinformatics over the next 12 months
 - 🧬 Interested in genomics, sequence analysis, and health data
 - 💻 Learning Python, R, Git, and Linux (WSL / Ubuntu)
 - 🛑 Based in Harare, Zimbabwe
