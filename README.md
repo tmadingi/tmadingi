@@ -13,7 +13,7 @@ Aspiring Bioinformatician from Zimbabwe | Biology + Code + Data
 - 📊 Data Analysis projects with Python and R
 - 🌱 Growing from beginner to job-ready bioinformatician
 
-- ## How to contact me
+ ## How to contact me
 - Github: [@tmadingi](https://github.com/tmadingi) 
 
 <!--
